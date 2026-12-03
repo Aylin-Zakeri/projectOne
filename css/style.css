@@ -4,3 +4,37 @@
     box-sizing: border-box;
     list-style: none;
 }
+.hesder{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 0 90px;
+    width: 100%;
+    height: 70px;
+    background-color: rgb(140, 228, 224);
+    position: fixed;
+}
+.hesder>div{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+}
+.hesder>div>ul{
+    opacity: 0.9;
+    font-size: 1.1rem;
+    transition: all 0.5s;
+    color: rgb(42, 41, 41);
+}
+.hesder>div>ul:hover{
+    color: white;
+    font-size: 1.2rem;
+}
+.hesder>div>ul:hover::after{
+    
+    width: 50px;
+    color: white;
+    left: 0;
+    bottom: 0;
+}
