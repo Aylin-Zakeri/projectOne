@@ -32,9 +32,14 @@
     font-size: 1.2rem;
 }
 .hesder>div>ul:hover::after{
-    
+
     width: 50px;
     color: white;
     left: 0;
     bottom: 0;
+}
+.hesder>input{
+    border-radius: 20px;
+    background-color: antiquewhite;
+    width: ;
 }
