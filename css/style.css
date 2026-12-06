@@ -41,5 +41,14 @@
 .hesder>input{
     border-radius: 20px;
     background-color: antiquewhite;
-    width: ;
+    border: none;
+    height: 35px;
+    width: 350px;
+    padding: 0 50px;
+}
+.hesder>input:hover{
+    background-color: darkcyan;
+}
+.banner>div{
+    
 }
